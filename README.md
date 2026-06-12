@@ -64,7 +64,9 @@ Reasons:
 * Extension does not match file signature
 * Executable file detected
 * High entropy may indicate packing or encryption
+## Screenshot
 
+![Extension Mismatch Detection](screenshots/Screenshot%202026-06-12%20124903.png)
 ## Technologies Used
 
 * Python 3
